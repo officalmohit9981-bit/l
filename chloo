@@ -1,0 +1,11 @@
+document.getElementById('yesBtn').addEventListener('click', function() {
+    document.getElementById('response').classList.remove('hidden');
+    document.getElementById('message').textContent = "Yay! I can't wait. Let's plan something amazing! ❤️";
+    document.querySelector('.question').style.display = 'none';
+});
+
+document.getElementById('noBtn').addEventListener('click', function() {
+    document.getElementById('response').classList.remove('hidden');
+    document.getElementById('message').textContent = "That's okay, no hard feelings. Maybe another time? 😊";
+    document.querySelector('.question').style.display = 'none';
+});
